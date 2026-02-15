@@ -1,0 +1,18 @@
+.bg-dark-subtle{
+    background-color: rgb(26, 42, 50) !important;
+}
+h1{
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+.card-choice{
+    background-color: darkslategray !important;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+.game-board-block {
+    background: darkslategray;
+    margin: 0;
+    aspect-ratio: 1; /* Pour garder un carré parfait */
+}
